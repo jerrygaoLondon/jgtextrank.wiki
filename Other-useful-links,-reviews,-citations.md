@@ -1,0 +1,1 @@
+Witt, N., Milz, T., & Seifert, C. (2018, October). Most Important First–Keyphrase Scoring for Improved Ranking in Settings With Limited Keyphrases. In International Conference on Discovery Science (pp. 373-385). Springer, Cham.
