@@ -1,1 +1,3 @@
 Witt, N., Milz, T., & Seifert, C. (2018, October). Most Important First–Keyphrase Scoring for Improved Ranking in Settings With Limited Keyphrases. In International Conference on Discovery Science (pp. 373-385). Springer, Cham.
+
+Choi, J., & Lee, H. (2024, Mar). Navigating the Ai Technology Landscape from Github Data. Available at SSRN 4755626. access via https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4755626
